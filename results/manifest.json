@@ -1,0 +1,26 @@
+{
+  "generator": "Qwen/Qwen3-4B",
+  "precision": "fp16",
+  "mock": false,
+  "k": 3,
+  "source": "7ae056d39eed716fc9b0e5ea192a076333941b1465003dd35d4bdc855ac29269",
+  "dataset": "8c0abd94e67f7f0d91f2c301ee5ee5a9b46ccd43b3b691e2251e9db9df579c57",
+  "revisions": {
+    "BAAI/bge-small-en-v1.5": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "Qwen/Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "Qwen/Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "seed": 317,
+  "gpu": "Tesla T4",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "networkx": "3.7",
+    "rank-bm25": "0.2.2",
+    "regex": "2025.11.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "sentence-transformers": "5.7.0"
+  }
+}
